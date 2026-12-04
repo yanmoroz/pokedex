@@ -10,6 +10,12 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "local",
+      "path": "Packages",
+    },
+  ],
   "files": [
     { "kind": "folder", "path": "Pokedex", "target-membership": [ "Pokedex" ] },
     { "kind": "folder", "path": "PokedexTests", "target-membership": [ "PokedexTests" ] },
@@ -34,6 +40,27 @@
         "compile-sources",
         "frameworks",
         "resources",
+      ],
+      "package-product-members": [
+        {
+          "product-name": "DesignSystem",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "DetailFeature",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "Persistence",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "PokeAPI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "PokedexFeature",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "TeamFeature",
+          "build-phase": { "build-phase": "frameworks" },
+        },
       ],
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
@@ -182,7 +209,7 @@
     "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
     "GCC_WARN_UNUSED_FUNCTION": "YES",
     "GCC_WARN_UNUSED_VARIABLE": "YES",
-    "IPHONEOS_DEPLOYMENT_TARGET": "17.6",
+    "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
     "LOCALIZATION_PREFERS_STRING_CATALOGS": "YES",
     "MTL_ENABLE_DEBUG_INFO[config=Debug]": "INCLUDE_SOURCE",
     "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",

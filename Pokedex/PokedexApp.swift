@@ -6,6 +6,8 @@
 //
 
 import SwiftUI
+import PokeAPI
+import PokedexFeature
 
 @main
 struct PokedexApp: App {
